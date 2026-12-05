@@ -42,7 +42,7 @@
 		"cost": 50,
 		"requiredResource": "Horses",
 		"uniques": [
-			"[+1 Gold] per [3] population [in this city]", "[+1 Gold] per [2] population [in this city] <after discovering [Economy]>",
+			"[+1 Gold] per [3] population [in this city]", "[+1 Gold] per [2] population [in this city] <after discovering [Economics]>",
 			"[+1 Happiness] from [Horses] tiles [in this city]"
 		],
 		"requiredTech": "Horseback Riding"
