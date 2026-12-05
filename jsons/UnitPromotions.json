@@ -21,7 +21,7 @@
       "[+10]% Strength <vs [{Military} {Land}] units>", "[+20]% Strength <vs [{Barbarian} {Land}] units>",
       "[1] additional attacks per turn", "[1] Movement", "[1] Sight", "Can move after attacking",
       "Earn [20]% of the damage done to [Land] units as [Faith] <when religion is enabled>", "Earn [20]% of killed [Land] unit's [Strength] as [Faith] <when religion is enabled>",
-      "[+50] % XP gained from combat"
+      "[50]% XP gained from combat"
     ]
   },
   {
