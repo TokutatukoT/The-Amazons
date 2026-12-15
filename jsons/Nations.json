@@ -25,7 +25,7 @@
         "favoredReligion": "Tengriism",
 		"uniqueName": "Combative, Horse-Loving Women",
 		"uniques": [
-			/*"[+1 Food, +1 Culture, +2 Happiness] from every [Pasture]", "[+1 Production, +1 Culture, +2 Happiness] from every [Camp]",*/
+			"[+1 Culture, +1 Happiness] from every [Pasture]", "[+1 Culture, +1 Happiness] from every [Camp]",
 			"No Maintenance costs for improvements in [Meadow] tiles",
 			"[-25]% maintenance costs <for [Ranged] units>", "[-25]% maintenance costs <for [Mounted] units>",
 			"[+50]% Production when constructing [Ranged] units [in all cities]", "[+50]% Production when constructing [Mounted] units [in all cities]",
